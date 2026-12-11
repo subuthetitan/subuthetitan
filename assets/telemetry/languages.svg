@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="112" viewBox="0 0 880 112" role="img" aria-labelledby="t d">
+<title id="t">Language distribution</title>
+<desc id="d">Share of source bytes across owned public repositories, as measured by GitHub linguist: Python 60.0%, JavaScript 30.8%, HTML 7.5%, CSS 1.4%, Dockerfile 0.1%, Other 0.1%.</desc>
+<style>
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+
+</style>
+<defs></defs>
+<rect width="880" height="112" rx="8" fill="#080E15"/><rect x="0.5" y="0.5" width="879" height="111" rx="7.5" fill="none" stroke="#1F2F3B"/>
+<text class="m" x="24" y="30" font-size="12" fill="#809CAE" letter-spacing="1">LANGUAGE DISTRIBUTION // SOURCE BYTES IN OWNED PUBLIC REPOSITORIES</text>
+<rect x="24.0" y="46" width="497.1" height="12" rx="2" fill="#4ED9E5"/>
+<rect x="523.1" y="46" width="254.6" height="12" rx="2" fill="#44E5B4"/>
+<rect x="779.7" y="46" width="60.4" height="12" rx="2" fill="#2FA3AE"/>
+<rect x="842.1" y="46" width="9.9" height="12" rx="2" fill="#5FB8D0"/>
+<rect x="854.1" y="46" width="0.0" height="12" rx="2" fill="#809CAE"/>
+<rect x="856.1" y="46" width="0.0" height="12" rx="2" fill="#3A5566"/>
+<rect x="24" y="78" width="10" height="10" rx="2" fill="#4ED9E5"/><text class="m" x="40" y="87" font-size="12" fill="#E6F4FA">Python <tspan fill="#809CAE">60.0%</tspan></text>
+<rect x="148.39999999999998" y="78" width="10" height="10" rx="2" fill="#44E5B4"/><text class="m" x="164.39999999999998" y="87" font-size="12" fill="#E6F4FA">JavaScript <tspan fill="#809CAE">30.8%</tspan></text>
+<rect x="301.59999999999997" y="78" width="10" height="10" rx="2" fill="#2FA3AE"/><text class="m" x="317.59999999999997" y="87" font-size="12" fill="#E6F4FA">HTML <tspan fill="#809CAE">7.5%</tspan></text>
+<rect x="404.4" y="78" width="10" height="10" rx="2" fill="#5FB8D0"/><text class="m" x="420.4" y="87" font-size="12" fill="#E6F4FA">CSS <tspan fill="#809CAE">1.4%</tspan></text>
+<rect x="500.0" y="78" width="10" height="10" rx="2" fill="#809CAE"/><text class="m" x="516.0" y="87" font-size="12" fill="#E6F4FA">Dockerfile <tspan fill="#809CAE">0.1%</tspan></text>
+<rect x="646.0" y="78" width="10" height="10" rx="2" fill="#3A5566"/><text class="m" x="662.0" y="87" font-size="12" fill="#E6F4FA">Other <tspan fill="#809CAE">0.1%</tspan></text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img" aria-labelledby="t d">
+<title id="t">Comms channel: Github</title>
+<desc id="d">Link to github.com/subuthetitan.</desc>
+<style>
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+
+</style>
+<defs></defs>
+
+<rect width="880" height="64" rx="8" fill="#111B24"/>
+<rect x="0.5" y="0.5" width="879" height="63" rx="7.5" fill="none" stroke="#4ED9E5" stroke-opacity="0.4"/>
+<circle cx="30" cy="32" r="4" fill="#44E5B4"/>
+<text class="m" x="48" y="38" font-size="13" fill="#809CAE" letter-spacing="1">CH-GITHUB</text>
+<text class="m" x="152" y="38" font-size="17" fill="#E6F4FA">github.com/subuthetitan</text>
+<text class="m" x="856" y="38" font-size="13" fill="#44E5B4" text-anchor="end" letter-spacing="1">OPEN CHANNEL &gt;</text>
+
+</svg>

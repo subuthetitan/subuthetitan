@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="48" viewBox="0 0 880 48" role="img" aria-labelledby="t d">
+<title id="t">Section 05: DEVELOPMENT LOG</title>
+<desc id="d">Terminal title bar for the DEVELOPMENT LOG section, showing the command git log --public --recent.</desc>
+<style>
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+
+</style>
+<defs></defs>
+
+<rect width="880" height="48" rx="8" fill="#111B24"/>
+<rect x="0.5" y="0.5" width="879" height="47" rx="7.5" fill="none" stroke="#1F2F3B"/>
+<rect x="0" y="10" width="3" height="28" fill="#4ED9E5"/>
+<text class="m" x="22" y="30" font-size="13" fill="#809CAE">05</text>
+<text class="m" x="52" y="31" font-size="19" font-weight="700" fill="#E6F4FA" letter-spacing="2">DEVELOPMENT LOG</text>
+<text class="m" x="860" y="30" font-size="13" text-anchor="end"><tspan fill="#44E5B4">$ </tspan><tspan fill="#809CAE">git log --public --recent</tspan></text>
+
+</svg>

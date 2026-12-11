@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="282" viewBox="0 0 880 282" role="img" aria-labelledby="t d">
+<title id="t">System capabilities</title>
+<desc id="d">Technologies grouped by category. LANGUAGES: Python, JavaScript, SQL, HTML / CSS; APPLICATION ENGINEERING: FastAPI, Flask, React, Vite, Tailwind CSS, MapLibre GL; DATA &amp; INFRASTRUCTURE: PostgreSQL, MySQL, SQLAlchemy, Alembic, Docker Compose; AI &amp; INTELLIGENT SYSTEMS: PyTorch, DINOv2, OpenCLIP, Embedding retrieval, Speech-to-text APIs; DEVELOPMENT TOOLS: Git &amp; GitHub, GitHub Actions, pytest, ESLint</desc>
+<style>
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+
+</style>
+<defs></defs>
+<rect width="880" height="282" rx="8" fill="#080E15"/><rect x="0.5" y="0.5" width="879" height="281" rx="7.5" fill="none" stroke="#1F2F3B"/><g transform="translate(24,27)" fill="none" stroke="#4ED9E5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5,4 L1.5,8 L5.5,12 M10.5,4 L14.5,8 L10.5,12 M9.2,2.5 L6.8,13.5"/></g>
+<text class="m" x="50" y="39.5" font-size="12.5" font-weight="700" fill="#E6F4FA" letter-spacing="1">LANGUAGES</text>
+<rect x="250" y="20" width="76" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="263" y="40" font-size="14" fill="#E6F4FA">Python</text>
+<rect x="334" y="20" width="110" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="347" y="40" font-size="14" fill="#E6F4FA">JavaScript</text>
+<rect x="452" y="20" width="51" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="465" y="40" font-size="14" fill="#E6F4FA">SQL</text>
+<rect x="512" y="20" width="110" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="525" y="40" font-size="14" fill="#E6F4FA">HTML / CSS</text>
+<line x1="24" y1="57" x2="856" y2="57" stroke="#1F2F3B"/>
+<g transform="translate(24,71)" fill="none" stroke="#4ED9E5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="2.5" width="13" height="11" rx="1.5"/><path d="M1.5,6 H14.5"/></g>
+<text class="m" x="50" y="83.5" font-size="12.5" font-weight="700" fill="#E6F4FA" letter-spacing="1">APPLICATION ENGINEERING</text>
+<rect x="250" y="64" width="85" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="263" y="84" font-size="14" fill="#E6F4FA">FastAPI</text>
+<rect x="343" y="64" width="68" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="356" y="84" font-size="14" fill="#E6F4FA">Flask</text>
+<rect x="419" y="64" width="68" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="432" y="84" font-size="14" fill="#E6F4FA">React</text>
+<rect x="495" y="64" width="60" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="508" y="84" font-size="14" fill="#E6F4FA">Vite</text>
+<rect x="562" y="64" width="127" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="575" y="84" font-size="14" fill="#E6F4FA">Tailwind CSS</text>
+<rect x="697" y="64" width="118" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="710" y="84" font-size="14" fill="#E6F4FA">MapLibre GL</text>
+<line x1="24" y1="101" x2="856" y2="101" stroke="#1F2F3B"/>
+<g transform="translate(24,115)" fill="none" stroke="#4ED9E5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="8" cy="4" rx="5.5" ry="2"/><path d="M2.5,4 V12 C2.5,13.2 5,14 8,14 S13.5,13.2 13.5,12 V4 M2.5,8 C2.5,9.2 5,10 8,10 S13.5,9.2 13.5,8"/></g>
+<text class="m" x="50" y="127.5" font-size="12.5" font-weight="700" fill="#E6F4FA" letter-spacing="1">DATA &amp; INFRASTRUCTURE</text>
+<rect x="250" y="108" width="110" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="263" y="128" font-size="14" fill="#E6F4FA">PostgreSQL</text>
+<rect x="368" y="108" width="68" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="381" y="128" font-size="14" fill="#E6F4FA">MySQL</text>
+<rect x="444" y="108" width="110" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="457" y="128" font-size="14" fill="#E6F4FA">SQLAlchemy</text>
+<rect x="562" y="108" width="85" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="575" y="128" font-size="14" fill="#E6F4FA">Alembic</text>
+<rect x="655" y="108" width="144" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="668" y="128" font-size="14" fill="#E6F4FA">Docker Compose</text>
+<line x1="24" y1="145" x2="856" y2="145" stroke="#1F2F3B"/>
+<g transform="translate(24,177)" fill="none" stroke="#4ED9E5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="3" cy="4" r="1.6"/><circle cx="3" cy="12" r="1.6"/><circle cx="8" cy="8" r="1.6"/><circle cx="13" cy="8" r="1.6"/><path d="M4.4,4.7 L6.7,7.2 M4.4,11.3 L6.7,8.8 M9.6,8 H11.4"/></g>
+<text class="m" x="50" y="189.5" font-size="12.5" font-weight="700" fill="#E6F4FA" letter-spacing="1">AI &amp; INTELLIGENT SYSTEMS</text>
+<rect x="250" y="152" width="85" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="263" y="172" font-size="14" fill="#E6F4FA">PyTorch</text>
+<rect x="343" y="152" width="76" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="356" y="172" font-size="14" fill="#E6F4FA">DINOv2</text>
+<rect x="427" y="152" width="93" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="440" y="172" font-size="14" fill="#E6F4FA">OpenCLIP</text>
+<rect x="528" y="152" width="186" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="541" y="172" font-size="14" fill="#E6F4FA">Embedding retrieval</text>
+<rect x="250" y="188" width="186" height="30" rx="4" fill="#16232E" stroke="#44E5B4" stroke-opacity="0.35"/>
+<text class="m" x="263" y="208" font-size="14" fill="#E6F4FA">Speech-to-text APIs</text>
+<line x1="24" y1="225" x2="856" y2="225" stroke="#1F2F3B"/>
+<g transform="translate(24,239)" fill="none" stroke="#4ED9E5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="2.5" width="13" height="11" rx="1.5"/><path d="M4.5,6 L7,8 L4.5,10 M8.5,10.5 H11.5"/></g>
+<text class="m" x="50" y="251.5" font-size="12.5" font-weight="700" fill="#E6F4FA" letter-spacing="1">DEVELOPMENT TOOLS</text>
+<rect x="250" y="232" width="127" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="263" y="252" font-size="14" fill="#E6F4FA">Git &amp; GitHub</text>
+<rect x="385" y="232" width="144" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="398" y="252" font-size="14" fill="#E6F4FA">GitHub Actions</text>
+<rect x="536" y="232" width="76" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="549" y="252" font-size="14" fill="#E6F4FA">pytest</text>
+<rect x="621" y="232" width="76" height="30" rx="4" fill="#16232E" stroke="#4ED9E5" stroke-opacity="0.35"/>
+<text class="m" x="634" y="252" font-size="14" fill="#E6F4FA">ESLint</text>
+</svg>
