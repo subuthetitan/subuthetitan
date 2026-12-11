@@ -1,0 +1,39 @@
+{
+  "_readme": "Only list technologies with repository or user-provided evidence. 'evidence' is documentation for maintainers and is not rendered.",
+  "groups": [
+    {"key": "LANGUAGES", "code": "LNG", "items": [
+      {"n": "Python", "evidence": "petfinder, venture-aid, LoanLedger"},
+      {"n": "JavaScript", "evidence": "atc-game, venture-aid frontend"},
+      {"n": "SQL", "evidence": "LoanLedger database_setup.sql"},
+      {"n": "HTML / CSS", "evidence": "LoanLedger templates, Tailwind projects"}
+    ]},
+    {"key": "APPLICATION ENGINEERING", "code": "APP", "items": [
+      {"n": "FastAPI", "evidence": "petfinder, venture-aid"},
+      {"n": "Flask", "evidence": "LoanLedger"},
+      {"n": "React", "evidence": "atc-game, venture-aid"},
+      {"n": "Vite", "evidence": "atc-game, venture-aid"},
+      {"n": "Tailwind CSS", "evidence": "atc-game, venture-aid"},
+      {"n": "MapLibre GL", "evidence": "venture-aid frontend package.json"}
+    ]},
+    {"key": "DATA & INFRASTRUCTURE", "code": "DAT", "items": [
+      {"n": "PostgreSQL", "evidence": "venture-aid docker-compose"},
+      {"n": "MySQL", "evidence": "LoanLedger"},
+      {"n": "SQLAlchemy", "evidence": "venture-aid requirements"},
+      {"n": "Alembic", "evidence": "venture-aid migrations"},
+      {"n": "Docker Compose", "evidence": "venture-aid"}
+    ]},
+    {"key": "AI & INTELLIGENT SYSTEMS", "code": "INT", "items": [
+      {"n": "PyTorch", "evidence": "petfinder requirements"},
+      {"n": "DINOv2", "evidence": "petfinder embedder"},
+      {"n": "OpenCLIP", "evidence": "petfinder requirements"},
+      {"n": "Embedding retrieval", "evidence": "petfinder matcher"},
+      {"n": "Speech-to-text APIs", "evidence": "venture-aid transcription service"}
+    ]},
+    {"key": "DEVELOPMENT TOOLS", "code": "DEV", "items": [
+      {"n": "Git & GitHub", "evidence": "all repositories"},
+      {"n": "GitHub Actions", "evidence": "venture-aid ci.yml"},
+      {"n": "pytest", "evidence": "venture-aid backend tests"},
+      {"n": "ESLint", "evidence": "atc-game"}
+    ]}
+  ]
+}

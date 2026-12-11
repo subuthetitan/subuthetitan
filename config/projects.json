@@ -1,0 +1,63 @@
+{
+  "_readme": "Add a project by appending an entry, then run: python scripts/build-assets.py. tier 'featured' renders a full card, 'archive' renders a slim row. 'demo' must stay null unless a live URL has been verified. 'art' selects the card illustration (atc, reid, registry, schema).",
+  "owner": "subuthetitan",
+  "projects": [
+    {
+      "id": "atc-game",
+      "mission": "MSN-2512-ATC",
+      "name": "atc-game",
+      "repo": "subuthetitan/atc-game",
+      "tier": "featured",
+      "art": "atc",
+      "accent": "cyan",
+      "domain": "AVIATION // SIMULATION",
+      "description": "Air traffic control simulator built around a priority queue. Sequence emergency, medical, VIP and regular traffic across three runways while fog, inspections and surges push back.",
+      "stack": ["React 19", "Vite", "Tailwind CSS", "JavaScript"],
+      "evidence": "package.json (react, vite, tailwindcss); src/ATCGame.jsx priority config, three runways, event system",
+      "demo": null
+    },
+    {
+      "id": "petfinder",
+      "mission": "MSN-2605-PET",
+      "name": "PawTrail",
+      "repo": "subuthetitan/petfinder",
+      "tier": "featured",
+      "art": "reid",
+      "accent": "emerald",
+      "domain": "COMPUTER VISION // RETRIEVAL",
+      "description": "Lost pet finder that re-identifies animals instead of classifying breeds. DINOv2 embeddings are ranked by cosine similarity, then blended with breed and a time-expanding search radius.",
+      "stack": ["Python", "FastAPI", "PyTorch", "DINOv2", "OpenCLIP"],
+      "evidence": "requirements.txt (fastapi, torch, transformers, open-clip-torch, numpy); app/matcher.py weights 0.70 / 0.20 / 0.10",
+      "demo": null
+    },
+    {
+      "id": "venture-aid",
+      "mission": "MSN-2609-VNT",
+      "name": "venture-aid",
+      "repo": "subuthetitan/venture-aid",
+      "tier": "featured",
+      "art": "registry",
+      "accent": "cyan",
+      "domain": "PRODUCT // SMART INDIA HACKATHON 2026",
+      "description": "Team build for scheme matching and application support. Surfaces contradictions between government sources, keeps every number out of the language model, and maps partner offices by district.",
+      "stack": ["Python", "FastAPI", "PostgreSQL", "React", "MapLibre", "Docker"],
+      "evidence": "backend/requirements.txt, frontend/package.json, docker-compose.yml (postgres:16), README rules, ci.yml",
+      "team": "Team of three. Public pull requests cover the partner locator and transparency ledger.",
+      "demo": null
+    },
+    {
+      "id": "loanledger",
+      "mission": "MSN-2605-LGR",
+      "name": "LoanLedger",
+      "repo": "subuthetitan/LoanLedger",
+      "tier": "archive",
+      "art": "schema",
+      "accent": "emerald",
+      "domain": "DATABASES // DBMS MINI PROJECT",
+      "description": "Loan and credit management system. Flask API over MySQL with five tables, an overdue trigger and two analytics views.",
+      "stack": ["Python", "Flask", "MySQL", "SQL"],
+      "evidence": "database_setup.sql (5 tables, 1 trigger, 2 views); app.py REST routes",
+      "demo": null
+    }
+  ]
+}

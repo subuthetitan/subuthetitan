@@ -1,0 +1,6 @@
+{
+  "_readme": "Verified public channels only. To add LinkedIn, append {\"key\":\"LINKEDIN\",\"label\":\"linkedin.com/in/<your-handle>\",\"url\":\"https://www.linkedin.com/in/<your-handle>\"} then run: python scripts/build-assets.py",
+  "channels": [
+    {"key": "GITHUB", "label": "github.com/subuthetitan", "url": "https://github.com/subuthetitan"}
+  ]
+}
