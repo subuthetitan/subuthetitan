@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" role="img" aria-labelledby="t d">
 <title id="t">Contribution grid</title>
-<desc id="d">Contribution heatmap for the last 12 months from the public profile calendar: 106 contributions across 11 active days.</desc>
+<desc id="d">Contribution heatmap for the last 12 months from the public profile calendar: 110 contributions across 12 active days.</desc>
 <style>
 .m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
 .lp{opacity:.9}
@@ -13,7 +13,7 @@
 <defs><clipPath id="gc"><rect x="46" y="60" width="816" height="112"/></clipPath><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#4ED9E5" stop-opacity="0"/><stop offset="1" stop-color="#4ED9E5" stop-opacity=".22"/></linearGradient></defs>
 <rect width="880" height="214" rx="8" fill="#080E15"/><rect x="0.5" y="0.5" width="879" height="213" rx="7.5" fill="none" stroke="#1F2F3B"/>
 <text class="m" x="24" y="30" font-size="12" fill="#809CAE" letter-spacing="1">CONTRIBUTION GRID // LAST 12 MONTHS</text>
-<text class="m" x="856" y="30" font-size="12" fill="#44E5B4" text-anchor="end" letter-spacing="1">106 SIGNALS LOGGED</text>
+<text class="m" x="856" y="30" font-size="12" fill="#44E5B4" text-anchor="end" letter-spacing="1">110 SIGNALS LOGGED</text>
 <text class="m" x="24" y="89" font-size="9" fill="#809CAE">MON</text>
 <text class="m" x="24" y="120" font-size="9" fill="#809CAE">WED</text>
 <text class="m" x="24" y="151" font-size="9" fill="#809CAE">FRI</text>
@@ -300,7 +300,7 @@
 <rect x="631.2" y="141.0" width="12" height="12" rx="2" fill="#14222d"/>
 <rect x="631.2" y="156.4" width="12" height="12" rx="2" fill="#44E5B4"/>
 <text class="m" x="647" y="54" font-size="9" fill="#809CAE">SEP</text>
-<rect x="646.6" y="64.0" width="12" height="12" rx="2" fill="#1b6a73"/>
+<rect x="646.6" y="64.0" width="12" height="12" rx="2" fill="#12353d"/>
 <rect x="646.6" y="79.4" width="12" height="12" rx="2" fill="#14222d"/>
 <rect x="646.6" y="94.8" width="12" height="12" rx="2" fill="#14222d"/>
 <rect x="646.6" y="110.2" width="12" height="12" rx="2" fill="#14222d"/>
@@ -398,9 +398,9 @@
 <rect x="846.8" y="94.8" width="12" height="12" rx="2" fill="#14222d"/>
 <rect x="846.8" y="110.2" width="12" height="12" rx="2" fill="#14222d"/>
 <rect x="846.8" y="125.6" width="12" height="12" rx="2" fill="#14222d"/>
-<rect x="846.8" y="141.0" width="12" height="12" rx="2" fill="#14222d"/>
+<rect x="846.8" y="141.0" width="12" height="12" rx="2" fill="#1b6a73"/>
 <g clip-path="url(#gc)"><g class="scan"><rect x="-70" y="60" width="70" height="111.8" fill="url(#sg)"/><rect x="-1.5" y="60" width="1.5" height="111.8" fill="#4ED9E5" fill-opacity=".8"/></g></g>
-<rect class="lp" x="844.8" y="62.0" width="16" height="16" rx="3" fill="none" stroke="#44E5B4"/>
+<rect class="lp" x="844.8" y="139.0" width="16" height="16" rx="3" fill="none" stroke="#44E5B4"/>
 <text class="m" x="46" y="198.8" font-size="9" fill="#809CAE">PUBLIC PROFILE CALENDAR. LEVELS ARE QUARTILES OF ACTIVE DAYS.</text>
 <text class="m" x="716" y="198.8" font-size="9" fill="#809CAE" text-anchor="end">LOW</text>
 <rect x="724" y="189.8" width="12" height="12" rx="2" fill="#14222d"/>
