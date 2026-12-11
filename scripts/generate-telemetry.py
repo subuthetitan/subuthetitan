@@ -41,7 +41,7 @@ def fetch():
         "contributions": cc["contributionCalendar"]["totalContributions"],
         "commits": cc["totalCommitContributions"],
         "pull_requests": cc["totalPullRequestContributions"],
-        "public_repos": u["repositories"]["totalCount"],
+        "public_repos": sum(1 for r in repos if not r["fork"] and r["name"] != OWNER),
         "languages": dict(sorted(langs.items())),
     }
 
