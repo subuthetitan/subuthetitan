@@ -12,7 +12,12 @@
       "accent": "cyan",
       "domain": "AVIATION // SIMULATION",
       "description": "Air traffic control simulator built around a priority queue. Sequence emergency, medical, VIP and regular traffic across three runways while fog, inspections and surges push back.",
-      "stack": ["React 19", "Vite", "Tailwind CSS", "JavaScript"],
+      "stack": [
+        "React 19",
+        "Vite",
+        "Tailwind CSS",
+        "JavaScript"
+      ],
       "evidence": "package.json (react, vite, tailwindcss); src/ATCGame.jsx priority config, three runways, event system",
       "demo": null
     },
@@ -26,7 +31,13 @@
       "accent": "emerald",
       "domain": "COMPUTER VISION // RETRIEVAL",
       "description": "Lost pet finder that re-identifies animals instead of classifying breeds. DINOv2 embeddings are ranked by cosine similarity, then blended with breed and a time-expanding search radius.",
-      "stack": ["Python", "FastAPI", "PyTorch", "DINOv2", "OpenCLIP"],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PyTorch",
+        "DINOv2",
+        "OpenCLIP"
+      ],
       "evidence": "requirements.txt (fastapi, torch, transformers, open-clip-torch, numpy); app/matcher.py weights 0.70 / 0.20 / 0.10",
       "demo": null
     },
@@ -40,10 +51,59 @@
       "accent": "cyan",
       "domain": "PRODUCT // SMART INDIA HACKATHON 2026",
       "description": "Team build for scheme matching and application support. Surfaces contradictions between government sources, keeps every number out of the language model, and maps partner offices by district.",
-      "stack": ["Python", "FastAPI", "PostgreSQL", "React", "MapLibre", "Docker"],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "React",
+        "MapLibre",
+        "Docker"
+      ],
       "evidence": "backend/requirements.txt, frontend/package.json, docker-compose.yml (postgres:16), README rules, ci.yml",
       "team": "Team of three. Public pull requests cover the partner locator and transparency ledger.",
       "demo": null
+    },
+    {
+      "id": "soc-sentinel",
+      "mission": "MSN-2611-SOC",
+      "name": "SOC-Sentinel",
+      "repo": "KLMonisha/SOC-Sentinel",
+      "tier": "featured",
+      "art": "soc",
+      "accent": "emerald",
+      "domain": "CYBERSECURITY // AI-ASSISTED INVESTIGATION",
+      "description": "Security case investigator. Correlates log events into cases with ATT&CK mappings and a heuristic risk score, cites event IDs in every report, and keeps all containment dry-run.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "Supabase"
+      ],
+      "evidence": "API_CONTRACT.md; backend/requirements.txt (fastapi, groq, psycopg); frontend/package.json; supabase/migrations",
+      "team": "Team project. Public pull requests cover backend endpoints and the database schema.",
+      "demo": null
+    },
+    {
+      "id": "ignis",
+      "mission": "MSN-2611-IGN",
+      "name": "IGNIS",
+      "repo": "DE9856/Ignis",
+      "tier": "featured",
+      "art": "ignis",
+      "accent": "cyan",
+      "domain": "AEROSPACE // NASA SPACE APPS 2026",
+      "description": "Evidence-first explorer of NASA microgravity combustion research. Matches a spacecraft fire-safety scenario to comparable investigations and shows where no evidence exists.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase"
+      ],
+      "evidence": "README.md; package.json (next, react, zod, supabase-js, recharts); homepage https://ignis-vert.vercel.app returned HTTP 200",
+      "team": "Team of five. Independent hackathon prototype, not an official NASA product. Public pull requests cover Supabase, deployment and integration infrastructure.",
+      "demo": "https://ignis-vert.vercel.app"
     },
     {
       "id": "loanledger",
@@ -55,7 +115,12 @@
       "accent": "emerald",
       "domain": "DATABASES // DBMS MINI PROJECT",
       "description": "Loan and credit management system. Flask API over MySQL with five tables, an overdue trigger and two analytics views.",
-      "stack": ["Python", "Flask", "MySQL", "SQL"],
+      "stack": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "SQL"
+      ],
       "evidence": "database_setup.sql (5 tables, 1 trigger, 2 views); app.py REST routes",
       "demo": null
     }

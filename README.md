@@ -37,6 +37,14 @@ aviation and product engineering.
 <br>
 <sub>source: <a href="https://github.com/subuthetitan/venture-aid">subuthetitan/venture-aid</a> | Team of three. Public pull requests cover the partner locator and transparency ledger.</sub>
 
+<a href="https://github.com/KLMonisha/SOC-Sentinel"><img src="assets/projects/soc-sentinel.svg" alt="SOC-Sentinel, MSN-2611-SOC: Security case investigator. Correlates log events into cases with ATT&CK mappings and a heuristic risk score, cites event IDs in every report, and keeps all containment dry-run. Stack: Python, FastAPI, React, TypeScript, Supabase." width="100%"></a>
+<br>
+<sub>source: <a href="https://github.com/KLMonisha/SOC-Sentinel">KLMonisha/SOC-Sentinel</a> | Team project. Public pull requests cover backend endpoints and the database schema.</sub>
+
+<a href="https://github.com/DE9856/Ignis"><img src="assets/projects/ignis.svg" alt="IGNIS, MSN-2611-IGN: Evidence-first explorer of NASA microgravity combustion research. Matches a spacecraft fire-safety scenario to comparable investigations and shows where no evidence exists. Stack: Next.js, React, TypeScript, Tailwind CSS, Supabase." width="100%"></a>
+<br>
+<sub>source: <a href="https://github.com/DE9856/Ignis">DE9856/Ignis</a> | demo: <a href="https://ignis-vert.vercel.app">live</a> | Team of five. Independent hackathon prototype, not an official NASA product. Public pull requests cover Supabase, deployment and integration infrastructure.</sub>
+
 <a href="https://github.com/subuthetitan/LoanLedger"><img src="assets/projects/loanledger.svg" alt="LoanLedger, MSN-2605-LGR: Loan and credit management system. Flask API over MySQL with five tables, an overdue trigger and two analytics views. Stack: Python, Flask, MySQL, SQL." width="100%"></a>
 <br>
 <sub>source: <a href="https://github.com/subuthetitan/LoanLedger">subuthetitan/LoanLedger</a></sub>

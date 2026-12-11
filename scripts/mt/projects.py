@@ -69,7 +69,38 @@ def art_schema(ax, ay, c, s=1.0):
     return "\n".join(o)
 
 
-ART = {"atc": art_atc, "reid": art_reid, "registry": art_registry}
+def art_soc(ax, ay, c):
+    nodes = [(ax+40, ay+50), (ax+105, ay+30), (ax+110, ay+95), (ax+175, ay+62), (ax+60, ay+130), (ax+170, ay+130)]
+    edges = [(0, 1), (0, 2), (1, 3), (2, 3), (2, 4), (3, 5), (2, 5)]
+    o = [f'<line x1="{nodes[a][0]}" y1="{nodes[a][1]}" x2="{nodes[b][0]}" y2="{nodes[b][1]}" stroke="{c}" stroke-opacity=".4"/>' for a, b in edges]
+    for i, (x, y) in enumerate(nodes):
+        hot = i == 3
+        col = AMBER if hot else c
+        if hot:
+            o.append(f'<circle class="pu" cx="{x}" cy="{y}" r="9" fill="none" stroke="{AMBER}" stroke-width="1.4"/>')
+        o.append(f'<circle cx="{x}" cy="{y}" r="5" fill="{BG}" stroke="{col}" stroke-width="1.6"/><circle cx="{x}" cy="{y}" r="2" fill="{col}"/>')
+    o.append(f'<text class="m" x="{ax+10}" y="{ay+164}" font-size="10" fill="{MUTED}">CASE GRAPH . CLAIMS CITE EVENT IDS</text>')
+    o.append(f'<text class="m" x="{ax+10}" y="{ay+180}" font-size="10" fill="{c}">CONTAINMENT: DRY RUN</text>')
+    return "\n".join(o)
+
+
+def art_ignis(ax, ay, c):
+    rnd = random.Random(11)
+    o = []
+    for r in range(6):
+        for k in range(9):
+            x, y = ax + 14 + k * 24, ay + 18 + r * 22
+            gap = (r, k) in {(2, 5), (2, 6), (3, 5), (3, 6), (3, 7)}
+            if gap:
+                o.append(f'<rect x="{x}" y="{y}" width="18" height="15" rx="2" fill="none" stroke="{AMBER}" stroke-opacity=".8" stroke-dasharray="3 2"/>')
+            else:
+                o.append(f'<rect x="{x}" y="{y}" width="18" height="15" rx="2" fill="{c}" fill-opacity="{0.12 + 0.5 * rnd.random():.2f}"/>')
+    o.append(f'<text class="m" x="{ax+10}" y="{ay+164}" font-size="10" fill="{MUTED}">COMPARABLE TESTS FOUND</text>')
+    o.append(f'<text class="m" x="{ax+10}" y="{ay+180}" font-size="10" fill="{AMBER}">DASHED = NO EVIDENCE</text>')
+    return "\n".join(o)
+
+
+ART = {"atc": art_atc, "reid": art_reid, "registry": art_registry, "soc": art_soc, "ignis": art_ignis}
 
 CSS = """
 .sw{animation:spin 9s linear infinite}

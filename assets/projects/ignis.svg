@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-labelledby="t d">
+<title id="t">IGNIS (MSN-2611-IGN)</title>
+<desc id="d">IGNIS, mission MSN-2611-IGN. Evidence-first explorer of NASA microgravity combustion research. Matches a spacecraft fire-safety scenario to comparable investigations and shows where no evidence exists. Stack: Next.js, React, TypeScript, Tailwind CSS, Supabase.</desc>
+<style>
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+
+.sw{animation:spin 9s linear infinite}
+.pu{transform-box:fill-box;transform-origin:center;animation:pu 3s ease-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pu{0%{opacity:.9;transform:scale(.6)}100%{opacity:0;transform:scale(2)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs></defs>
+
+<rect width="880" height="240" rx="10" fill="#111B24"/>
+<rect x="0.5" y="0.5" width="879" height="239" rx="9.5" fill="none" stroke="#1F2F3B"/>
+<rect x="0" y="16" width="4" height="208" fill="#4ED9E5"/>
+<rect x="590" y="20" width="270" height="200" rx="6" fill="#080E15" stroke="#1F2F3B"/>
+<path d="M590,28 V20 H598 M852,20 H860 V28 M860,212 V220 H852 M598,220 H590 V212" fill="none" stroke="#4ED9E5" stroke-opacity="0.6" stroke-width="1.2"/>
+<text class="m" x="36" y="38" font-size="12" fill="#4ED9E5" letter-spacing="1.5">MSN-2611-IGN</text>
+<text class="m" x="36" y="58" font-size="11" fill="#809CAE" letter-spacing="1">AEROSPACE // NASA SPACE APPS 2026</text>
+<text class="m" x="36" y="94" font-size="30" font-weight="700" fill="#E6F4FA">IGNIS</text>
+<text class="m" x="36" y="122" font-size="14" fill="#809CAE">Evidence-first explorer of NASA microgravity combustion</text><text class="m" x="36" y="142" font-size="14" fill="#809CAE">research. Matches a spacecraft fire-safety scenario to</text><text class="m" x="36" y="162" font-size="14" fill="#809CAE">comparable investigations and shows where no evidence</text><text class="m" x="36" y="182" font-size="14" fill="#809CAE">exists.</text>
+<rect x="36" y="198" width="77" height="24" rx="3" fill="#16232E" stroke="#4ED9E5" stroke-opacity=".4"/><text class="m" x="47" y="214.5" font-size="13" fill="#E6F4FA">Next.js</text>
+<rect x="121" y="198" width="61" height="24" rx="3" fill="#16232E" stroke="#4ED9E5" stroke-opacity=".4"/><text class="m" x="132" y="214.5" font-size="13" fill="#E6F4FA">React</text>
+<rect x="190" y="198" width="100" height="24" rx="3" fill="#16232E" stroke="#4ED9E5" stroke-opacity=".4"/><text class="m" x="201" y="214.5" font-size="13" fill="#E6F4FA">TypeScript</text>
+<rect x="298" y="198" width="116" height="24" rx="3" fill="#16232E" stroke="#4ED9E5" stroke-opacity=".4"/><text class="m" x="309" y="214.5" font-size="13" fill="#E6F4FA">Tailwind CSS</text>
+<rect x="421" y="198" width="84" height="24" rx="3" fill="#16232E" stroke="#4ED9E5" stroke-opacity=".4"/><text class="m" x="432" y="214.5" font-size="13" fill="#E6F4FA">Supabase</text>
+<rect x="614" y="42" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.35"/>
+<rect x="638" y="42" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.40"/>
+<rect x="662" y="42" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.58"/>
+<rect x="686" y="42" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.35"/>
+<rect x="710" y="42" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.37"/>
+<rect x="734" y="42" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.41"/>
+<rect x="758" y="42" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.21"/>
+<rect x="782" y="42" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.38"/>
+<rect x="806" y="42" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.43"/>
+<rect x="614" y="64" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.52"/>
+<rect x="638" y="64" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.17"/>
+<rect x="662" y="64" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.27"/>
+<rect x="686" y="64" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.17"/>
+<rect x="710" y="64" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.52"/>
+<rect x="734" y="64" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.47"/>
+<rect x="758" y="64" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.14"/>
+<rect x="782" y="64" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.61"/>
+<rect x="806" y="64" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.60"/>
+<rect x="614" y="86" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.45"/>
+<rect x="638" y="86" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.43"/>
+<rect x="662" y="86" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.20"/>
+<rect x="686" y="86" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.13"/>
+<rect x="710" y="86" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.38"/>
+<rect x="734" y="86" width="18" height="15" rx="2" fill="none" stroke="#E5B84E" stroke-opacity=".8" stroke-dasharray="3 2"/>
+<rect x="758" y="86" width="18" height="15" rx="2" fill="none" stroke="#E5B84E" stroke-opacity=".8" stroke-dasharray="3 2"/>
+<rect x="782" y="86" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.15"/>
+<rect x="806" y="86" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.22"/>
+<rect x="614" y="108" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.24"/>
+<rect x="638" y="108" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.14"/>
+<rect x="662" y="108" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.35"/>
+<rect x="686" y="108" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.34"/>
+<rect x="710" y="108" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.54"/>
+<rect x="734" y="108" width="18" height="15" rx="2" fill="none" stroke="#E5B84E" stroke-opacity=".8" stroke-dasharray="3 2"/>
+<rect x="758" y="108" width="18" height="15" rx="2" fill="none" stroke="#E5B84E" stroke-opacity=".8" stroke-dasharray="3 2"/>
+<rect x="782" y="108" width="18" height="15" rx="2" fill="none" stroke="#E5B84E" stroke-opacity=".8" stroke-dasharray="3 2"/>
+<rect x="806" y="108" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.38"/>
+<rect x="614" y="130" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.44"/>
+<rect x="638" y="130" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.37"/>
+<rect x="662" y="130" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.45"/>
+<rect x="686" y="130" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.35"/>
+<rect x="710" y="130" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.26"/>
+<rect x="734" y="130" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.62"/>
+<rect x="758" y="130" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.62"/>
+<rect x="782" y="130" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.54"/>
+<rect x="806" y="130" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.47"/>
+<rect x="614" y="152" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.28"/>
+<rect x="638" y="152" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.23"/>
+<rect x="662" y="152" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.26"/>
+<rect x="686" y="152" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.16"/>
+<rect x="710" y="152" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.50"/>
+<rect x="734" y="152" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.32"/>
+<rect x="758" y="152" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.54"/>
+<rect x="782" y="152" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.31"/>
+<rect x="806" y="152" width="18" height="15" rx="2" fill="#4ED9E5" fill-opacity="0.60"/>
+<text class="m" x="610" y="188" font-size="10" fill="#809CAE">COMPARABLE TESTS FOUND</text>
+<text class="m" x="610" y="204" font-size="10" fill="#E5B84E">DASHED = NO EVIDENCE</text>
+
+</svg>
