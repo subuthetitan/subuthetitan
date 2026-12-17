@@ -392,6 +392,7 @@
 <rect x="846.8" y="79.4" width="12" height="12" rx="2" fill="#14222d"/>
 <rect x="846.8" y="94.8" width="12" height="12" rx="2" fill="#14222d"/>
 <rect x="846.8" y="110.2" width="12" height="12" rx="2" fill="#14222d"/>
+<rect x="846.8" y="125.6" width="12" height="12" rx="2" fill="#14222d"/>
 <rect class="lp" x="829.4" y="139.0" width="16" height="16" rx="3" fill="none" stroke="#44E5B4"/>
 <text class="m" x="46" y="198.8" font-size="9" fill="#809CAE">PUBLIC PROFILE CALENDAR. LEVELS ARE QUARTILES OF ACTIVE DAYS.</text>
 <text class="m" x="716" y="198.8" font-size="9" fill="#809CAE" text-anchor="end">LOW</text>
